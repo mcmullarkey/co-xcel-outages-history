@@ -7,7 +7,7 @@
       "customers": 33,
       "off_": 1796995440000,
       "etr": 1797011100000,
-      "ticket": "11182642",
+      "ticket": "11184242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -29,13 +29,41 @@
   },
   {
     "attributes": {
+      "objectid": 312904,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797014340000,
+      "etr": 1797029100000,
+      "ticket": "11184242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4779582.617200002,-11935075.5181",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{9AA5C13F-FA57-466D-851A-B0284C011371}",
+      "county": "GARFIELD",
+      "cause": "Unplanned",
+      "city": "Carbondale",
+      "xcelarea": "Carbondale"
+    },
+    "geometry": {
+      "x": -11935075.518100001,
+      "y": 4779582.6172000021
+    }
+  },
+  {
+    "attributes": {
       "objectid": 312878,
       "boundary": null,
       "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 1,
       "off_": 1797007680000,
       "etr": 1797022800000,
-      "ticket": "11182642",
+      "ticket": "11184242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -59,11 +87,11 @@
     "attributes": {
       "objectid": 312901,
       "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 3,
       "off_": 1797012840000,
       "etr": 1797027300000,
-      "ticket": "11182642",
+      "ticket": "11184242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -81,34 +109,6 @@
     "geometry": {
       "x": -11681170.191,
       "y": 4822925.4180999994
-    }
-  },
-  {
-    "attributes": {
-      "objectid": 312882,
-      "boundary": null,
-      "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 1,
-      "off_": 1797008460000,
-      "etr": 1797023700000,
-      "ticket": "11182642",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4824995.2289,-11690416.979",
-      "states": "CO",
-      "crewstatus": "Crew Onsite",
-      "globalid": "{65909204-E780-422F-9278-66FCA72CE16E}",
-      "county": "DENVER",
-      "cause": "Unplanned",
-      "city": "Denver",
-      "xcelarea": "Denver"
-    },
-    "geometry": {
-      "x": -11690416.979,
-      "y": 4824995.2289000005
     }
   }
 ]
