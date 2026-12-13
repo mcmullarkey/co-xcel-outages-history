@@ -7,7 +7,7 @@
       "customers": 57,
       "off_": 1797109740000,
       "etr": 1797124500000,
-      "ticket": "12222642",
+      "ticket": "12224242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -35,7 +35,7 @@
       "customers": 4,
       "off_": 1797111000000,
       "etr": 1797125400000,
-      "ticket": "12222642",
+      "ticket": "12224242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -57,13 +57,41 @@
   },
   {
     "attributes": {
+      "objectid": 313252,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797114720000,
+      "etr": 1797129900000,
+      "ticket": "12224242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4873938.835699998,-11718516.0913",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{51103653-F22A-41ED-AF9B-D181EC9387F0}",
+      "county": "BOULDER",
+      "cause": "Unplanned",
+      "city": "Boulder",
+      "xcelarea": "Boulder"
+    },
+    "geometry": {
+      "x": -11718516.0913,
+      "y": 4873938.8356999978
+    }
+  },
+  {
+    "attributes": {
       "objectid": 313235,
       "boundary": null,
       "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 1,
       "off_": 1797106200000,
       "etr": 1797120900000,
-      "ticket": "12222642",
+      "ticket": "12224242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -81,34 +109,6 @@
     "geometry": {
       "x": -11716704.1851,
       "y": 4824725.0494000018
-    }
-  },
-  {
-    "attributes": {
-      "objectid": 313249,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1797113100000,
-      "etr": 1797128100000,
-      "ticket": "12222642",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4850349.973499998,-11696363.1853",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{6C0DD4E1-1BF8-433B-BE7B-E54D82F779D2}",
-      "county": "JEFFERSON",
-      "cause": "Unplanned",
-      "city": "Westminster",
-      "xcelarea": "Westminster"
-    },
-    "geometry": {
-      "x": -11696363.1853,
-      "y": 4850349.9734999985
     }
   }
 ]
