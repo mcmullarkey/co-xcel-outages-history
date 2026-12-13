@@ -7,7 +7,7 @@
       "customers": 7,
       "off_": 1797138600000,
       "etr": 1797153300000,
-      "ticket": "13074242",
+      "ticket": "13080642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -35,7 +35,7 @@
       "customers": 24,
       "off_": 1797138660000,
       "etr": 1797153300000,
-      "ticket": "13074242",
+      "ticket": "13080642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -63,7 +63,7 @@
       "customers": 2,
       "off_": 1797138660000,
       "etr": 1797153300000,
-      "ticket": "13074242",
+      "ticket": "13080642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -85,13 +85,41 @@
   },
   {
     "attributes": {
+      "objectid": 313338,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 1,
+      "off_": 1797148440000,
+      "etr": 1797177600000,
+      "ticket": "13080642",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4813061.319499999,-11689144.7776",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{018C212D-E812-4DA1-BEE1-E8F7E5454ACE}",
+      "county": "ARAPAHOE",
+      "cause": "Planned",
+      "city": "Englewood",
+      "xcelarea": "Englewood"
+    },
+    "geometry": {
+      "x": -11689144.7776,
+      "y": 4813061.3194999993
+    }
+  },
+  {
+    "attributes": {
       "objectid": 313288,
       "boundary": null,
       "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 13,
       "off_": 1797122280000,
       "etr": 1797162300000,
-      "ticket": "13074242",
+      "ticket": "13080642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -115,11 +143,11 @@
     "attributes": {
       "objectid": 313329,
       "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 1,
       "off_": 1797146880000,
       "etr": 1797161400000,
-      "ticket": "13074242",
+      "ticket": "13080642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -127,7 +155,7 @@
       "datastatus": null,
       "latlong": "4812319.979999997,-11732834.917",
       "states": "CO",
-      "crewstatus": null,
+      "crewstatus": "Crew Onsite",
       "globalid": "{2B49994D-B629-4BD6-9A35-92F2F484B07A}",
       "county": "CLEAR CREEK",
       "cause": "Unplanned",
@@ -141,30 +169,58 @@
   },
   {
     "attributes": {
-      "objectid": 313332,
+      "objectid": 313343,
       "boundary": null,
       "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
       "customers": 1,
-      "off_": 1797147660000,
-      "etr": 1797162300000,
-      "ticket": "13074242",
+      "off_": 1797148740000,
+      "etr": 1797163200000,
+      "ticket": "13080642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
       "outagestatus": 0,
       "datastatus": null,
-      "latlong": "4874437.338100001,-11718328.45",
+      "latlong": "4842773.152099997,-11708388.8006",
       "states": "CO",
-      "crewstatus": "",
-      "globalid": "{36434F39-F763-4C7B-AAA2-B1548081A8FF}",
-      "county": "BOULDER",
+      "crewstatus": null,
+      "globalid": "{57B2D9B0-AF1F-4DEF-96BE-3F5EB8ED81E1}",
+      "county": "JEFFERSON",
       "cause": "Unplanned",
-      "city": "Boulder",
-      "xcelarea": "Boulder"
+      "city": "Golden",
+      "xcelarea": "Golden"
     },
     "geometry": {
-      "x": -11718328.449999999,
-      "y": 4874437.3381000012
+      "x": -11708388.8006,
+      "y": 4842773.1520999968
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 313344,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 75,
+      "off_": 1797148800000,
+      "etr": 1797174000000,
+      "ticket": "13080642",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4815323.186399996,-11726821.6908",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{434891AD-EFD2-4356-B760-1FC9920DB7B8}",
+      "county": "JEFFERSON",
+      "cause": "Planned",
+      "city": "Evergreen",
+      "xcelarea": "Evergreen"
+    },
+    "geometry": {
+      "x": -11726821.6908,
+      "y": 4815323.1863999963
     }
   }
 ]
