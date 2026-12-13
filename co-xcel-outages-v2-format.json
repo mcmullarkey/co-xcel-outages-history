@@ -3,11 +3,11 @@
     "attributes": {
       "objectid": 313259,
       "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 1,
       "off_": 1797117240000,
       "etr": 1797131700000,
-      "ticket": "12235042",
+      "ticket": "13001042",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -15,7 +15,7 @@
       "datastatus": null,
       "latlong": "4819698.602799997,-11652767.9324",
       "states": "CO",
-      "crewstatus": null,
+      "crewstatus": "Crew Onsite",
       "globalid": "{6B24C534-065B-499A-A902-F16D0A62DEB1}",
       "county": "ARAPAHOE",
       "cause": "Unplanned",
@@ -29,30 +29,30 @@
   },
   {
     "attributes": {
-      "objectid": 313257,
+      "objectid": 313263,
       "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 25,
-      "off_": 1797117240000,
-      "etr": 1797131700000,
-      "ticket": "12235042",
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797119400000,
+      "etr": 1797134400000,
+      "ticket": "13001042",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
       "outagestatus": 0,
       "datastatus": null,
-      "latlong": "4819819.971299998,-11652800.084800001",
+      "latlong": "4825329.236599997,-11671578.408300001",
       "states": "CO",
       "crewstatus": null,
-      "globalid": "{EC58E30C-6302-4F4C-AB59-CA43B620156B}",
+      "globalid": "{518132CA-B2E2-46DA-8B17-E4D328AF0A41}",
       "county": "ARAPAHOE",
       "cause": "Unplanned",
-      "city": "Watkins,  Aurora",
-      "xcelarea": "Watkins,  Aurora"
+      "city": "Aurora",
+      "xcelarea": "Aurora"
     },
     "geometry": {
-      "x": -11652800.084800001,
-      "y": 4819819.9712999985
+      "x": -11671578.408300001,
+      "y": 4825329.2365999967
     }
   },
   {
@@ -63,7 +63,7 @@
       "customers": 697,
       "off_": 1797115860000,
       "etr": 1797130800000,
-      "ticket": "12235042",
+      "ticket": "13001042",
       "outageimpact": "Medium",
       "outagetype": "Outage",
       "medialink": null,
@@ -85,13 +85,97 @@
   },
   {
     "attributes": {
+      "objectid": 313264,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797120240000,
+      "etr": 1797135300000,
+      "ticket": "13001042",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4587739.6504999995,-11814735.1766",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{41FE7D31-3C4D-4356-AC39-224568B89B7B}",
+      "county": "SAGUACHE",
+      "cause": "Unplanned",
+      "city": "Saguache",
+      "xcelarea": "Saguache"
+    },
+    "geometry": {
+      "x": -11814735.1766,
+      "y": 4587739.6504999995
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 313257,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 25,
+      "off_": 1797117240000,
+      "etr": 1797131700000,
+      "ticket": "13001042",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4819819.971299998,-11652800.084800001",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{EC58E30C-6302-4F4C-AB59-CA43B620156B}",
+      "county": "ARAPAHOE",
+      "cause": "Unplanned",
+      "city": "Watkins,  Aurora",
+      "xcelarea": "Watkins,  Aurora"
+    },
+    "geometry": {
+      "x": -11652800.084800001,
+      "y": 4819819.9712999985
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 313266,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797120540000,
+      "etr": 1797135300000,
+      "ticket": "13001042",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4827583.400300004,-11684221.425999999",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{2DF3041E-F3AD-4C44-86A4-F1B9C6442B71}",
+      "county": "DENVER",
+      "cause": "Unplanned",
+      "city": "Denver",
+      "xcelarea": "Denver"
+    },
+    "geometry": {
+      "x": -11684221.425999999,
+      "y": 4827583.4003000036
+    }
+  },
+  {
+    "attributes": {
       "objectid": 313235,
       "boundary": null,
       "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 1,
       "off_": 1797106200000,
       "etr": 1797127200000,
-      "ticket": "12235042",
+      "ticket": "13001042",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
