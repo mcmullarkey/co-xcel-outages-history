@@ -7,7 +7,7 @@
       "customers": 2,
       "off_": 1797227640000,
       "etr": 1797242400000,
-      "ticket": "14063042",
+      "ticket": "14064242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -31,11 +31,11 @@
     "attributes": {
       "objectid": 313637,
       "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 1,
       "off_": 1797222480000,
       "etr": 1797237000000,
-      "ticket": "14063042",
+      "ticket": "14064242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -43,7 +43,7 @@
       "datastatus": null,
       "latlong": "4727785.989799999,-12080450.539900001",
       "states": "CO",
-      "crewstatus": null,
+      "crewstatus": "Crew Onsite",
       "globalid": "{386D48CA-6AE3-4A5B-82D6-EFFBC0A97DE0}",
       "county": "MESA",
       "cause": "Unplanned",
@@ -53,6 +53,62 @@
     "geometry": {
       "x": -12080450.539900001,
       "y": 4727785.9897999987
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 313658,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 58,
+      "off_": 1797229680000,
+      "etr": 1797244200000,
+      "ticket": "14064242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4864209.2491,-11698431.875500001",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{452EB8E9-57FF-4068-A6A6-64B6572F0765}",
+      "county": "BOULDER",
+      "cause": "Unplanned",
+      "city": "Lafayette",
+      "xcelarea": "Lafayette"
+    },
+    "geometry": {
+      "x": -11698431.875500001,
+      "y": 4864209.2490999997
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 313659,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797229800000,
+      "etr": 1797244200000,
+      "ticket": "14064242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4814015.0713,-11664661.6274",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{97A2761E-A58F-42E3-A74E-285EBEAC3D41}",
+      "county": "ARAPAHOE",
+      "cause": "Unplanned",
+      "city": "Aurora",
+      "xcelarea": "Aurora"
+    },
+    "geometry": {
+      "x": -11664661.6274,
+      "y": 4814015.0713
     }
   }
 ]
