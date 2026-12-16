@@ -1,30 +1,30 @@
 [
   {
     "attributes": {
-      "objectid": 314865,
+      "objectid": 314862,
       "boundary": null,
       "comments": "We are performing work in your area to maintain safe and reliable power to you.",
-      "customers": 1,
-      "off_": 1797409320000,
-      "etr": null,
-      "ticket": "16092242",
+      "customers": 4,
+      "off_": 1797408960000,
+      "etr": 1797435000000,
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
       "outagestatus": 0,
       "datastatus": null,
-      "latlong": "4930179.5568,-11668039.6252",
+      "latlong": "4942297.771399997,-11670805.4113",
       "states": "CO",
       "crewstatus": null,
-      "globalid": "{C69E1DC7-0F39-4E04-A918-4E941A1A060B}",
+      "globalid": "{BB5429BA-CDAD-4D2A-AD2F-B6BF12D5F0BF}",
       "county": "WELD",
       "cause": "Planned",
-      "city": "Greeley",
-      "xcelarea": "Greeley"
+      "city": "Windsor,  Eaton",
+      "xcelarea": "Windsor,  Eaton"
     },
     "geometry": {
-      "x": -11668039.6252,
-      "y": 4930179.5568000004
+      "x": -11670805.4113,
+      "y": 4942297.7713999972
     }
   },
   {
@@ -35,7 +35,7 @@
       "customers": 18,
       "off_": 1797409980000,
       "etr": 1797425100000,
-      "ticket": "16092242",
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -57,30 +57,198 @@
   },
   {
     "attributes": {
-      "objectid": 314942,
+      "objectid": 314972,
       "boundary": null,
       "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 13,
-      "off_": 1797412440000,
-      "etr": 1797426900000,
-      "ticket": "16092242",
+      "customers": 1,
+      "off_": 1797413640000,
+      "etr": 1797428700000,
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
       "outagestatus": 0,
       "datastatus": null,
-      "latlong": "4827042.381399997,-11695127.7861",
+      "latlong": "4924053.358000003,-11656872.5949",
       "states": "CO",
       "crewstatus": null,
-      "globalid": "{313E5DCB-F772-4232-9796-CC6CBA87FE2C}",
+      "globalid": "{8A27551B-A950-4CB8-BD94-CDCDFD45D017}",
+      "county": "WELD",
+      "cause": "Unplanned",
+      "city": "Greeley",
+      "xcelarea": "Greeley"
+    },
+    "geometry": {
+      "x": -11656872.594900001,
+      "y": 4924053.3580000028
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 314977,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797413880000,
+      "etr": 1797428700000,
+      "ticket": "16094242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4824763.7597,-11695228.3488",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{EF5FEE41-71F9-44CE-A1DD-21D9F70D2B39}",
       "county": "JEFFERSON",
       "cause": "Unplanned",
       "city": "Lakewood",
       "xcelarea": "Lakewood"
     },
     "geometry": {
-      "x": -11695127.7861,
-      "y": 4827042.3813999966
+      "x": -11695228.3488,
+      "y": 4824763.7597000003
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 314946,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 99,
+      "off_": 1797412800000,
+      "etr": 1797438600000,
+      "ticket": "16094242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4862893.737099998,-11716052.4384",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{42BA2BF5-5476-473A-8D5F-C622168A5F6E}",
+      "county": "BOULDER",
+      "cause": "Planned",
+      "city": "Boulder",
+      "xcelarea": "Boulder"
+    },
+    "geometry": {
+      "x": -11716052.4384,
+      "y": 4862893.7370999977
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 314865,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 1,
+      "off_": 1797409320000,
+      "etr": null,
+      "ticket": "16094242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4930179.5568,-11668039.6252",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{C69E1DC7-0F39-4E04-A918-4E941A1A060B}",
+      "county": "WELD",
+      "cause": "Planned",
+      "city": "Greeley",
+      "xcelarea": "Greeley"
+    },
+    "geometry": {
+      "x": -11668039.6252,
+      "y": 4930179.5568000004
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 314976,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 10,
+      "off_": 1797413760000,
+      "etr": 1797428700000,
+      "ticket": "16094242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4925351.110799998,-11701953.3752",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{F70C3A66-6BA7-4B18-A9A5-CE4A455FCD85}",
+      "county": "LARIMER",
+      "cause": "Planned",
+      "city": "Loveland",
+      "xcelarea": "Loveland"
+    },
+    "geometry": {
+      "x": -11701953.3752,
+      "y": 4925351.110799998
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 314829,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 5,
+      "off_": 1797407760000,
+      "etr": 1797435000000,
+      "ticket": "16094242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4798758.659199998,-11997912.1546",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{687BF11F-662D-4E48-9DB8-0469C5C41EC0}",
+      "county": "GARFIELD",
+      "cause": "Planned",
+      "city": "Rifle",
+      "xcelarea": "Rifle"
+    },
+    "geometry": {
+      "x": -11997912.1546,
+      "y": 4798758.6591999978
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 314925,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 1,
+      "off_": 1797411480000,
+      "etr": 1797426000000,
+      "ticket": "16094242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4806848.2689,-11682707.903900001",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{DA9AB52B-B006-4438-BC21-FFB283AB20E3}",
+      "county": "ARAPAHOE",
+      "cause": "Unplanned",
+      "city": "Centennial",
+      "xcelarea": "Centennial"
+    },
+    "geometry": {
+      "x": -11682707.903900001,
+      "y": 4806848.2688999996
     }
   },
   {
@@ -91,7 +259,7 @@
       "customers": 6,
       "off_": 1797406740000,
       "etr": 1797421500000,
-      "ticket": "16092242",
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -113,13 +281,41 @@
   },
   {
     "attributes": {
+      "objectid": 314974,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 12,
+      "off_": 1797413820000,
+      "etr": 1797428700000,
+      "ticket": "16094242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4806993.154200003,-11685929.1293",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{22C46F4E-8BC7-4203-A669-0930440E401F}",
+      "county": "ARAPAHOE",
+      "cause": "Planned",
+      "city": "Centennial",
+      "xcelarea": "Centennial"
+    },
+    "geometry": {
+      "x": -11685929.1293,
+      "y": 4806993.1542000026
+    }
+  },
+  {
+    "attributes": {
       "objectid": 314779,
       "boundary": null,
       "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 1,
       "off_": 1797399120000,
       "etr": 1797419700000,
-      "ticket": "16092242",
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -141,13 +337,41 @@
   },
   {
     "attributes": {
+      "objectid": 314957,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 73,
+      "off_": 1797413220000,
+      "etr": 1797435000000,
+      "ticket": "16094242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4819883.888999999,-11679305.1654",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{34BE9B1E-247D-422A-B765-62770160CC2D}",
+      "county": "DENVER",
+      "cause": "Planned",
+      "city": "Denver",
+      "xcelarea": "Denver"
+    },
+    "geometry": {
+      "x": -11679305.1654,
+      "y": 4819883.8889999986
+    }
+  },
+  {
+    "attributes": {
       "objectid": 314815,
       "boundary": null,
       "comments": "We are performing work in your area to maintain safe and reliable power to you.",
       "customers": 10,
       "off_": 1797406440000,
       "etr": 1797421500000,
-      "ticket": "16092242",
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -175,7 +399,7 @@
       "customers": 9,
       "off_": 1797408540000,
       "etr": 1797423300000,
-      "ticket": "16092242",
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -197,30 +421,58 @@
   },
   {
     "attributes": {
-      "objectid": 314862,
+      "objectid": 314965,
       "boundary": null,
       "comments": "We are performing work in your area to maintain safe and reliable power to you.",
-      "customers": 4,
-      "off_": 1797408960000,
-      "etr": 1797435000000,
-      "ticket": "16092242",
+      "customers": 22,
+      "off_": 1797413400000,
+      "etr": 1797431400000,
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
       "outagestatus": 0,
       "datastatus": null,
-      "latlong": "4942297.771399997,-11670805.4113",
+      "latlong": "4868955.1044000015,-11721580.9417",
       "states": "CO",
       "crewstatus": null,
-      "globalid": "{BB5429BA-CDAD-4D2A-AD2F-B6BF12D5F0BF}",
-      "county": "WELD",
+      "globalid": "{C90C0DFE-7E7A-417E-AD02-6A125726CF40}",
+      "county": "BOULDER",
       "cause": "Planned",
-      "city": "Windsor,  Eaton",
-      "xcelarea": "Windsor,  Eaton"
+      "city": "Boulder",
+      "xcelarea": "Boulder"
     },
     "geometry": {
-      "x": -11670805.4113,
-      "y": 4942297.7713999972
+      "x": -11721580.9417,
+      "y": 4868955.1044000015
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 314938,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 4,
+      "off_": 1797412320000,
+      "etr": null,
+      "ticket": "16094242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4965608.131700002,-11685117.9575",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{72F88F47-EBA7-47DA-9558-0F290F1133AF}",
+      "county": "LARIMER",
+      "cause": "Planned",
+      "city": "Wellington,  Fort Collins",
+      "xcelarea": "Wellington,  Fort Collins"
+    },
+    "geometry": {
+      "x": -11685117.9575,
+      "y": 4965608.1317000017
     }
   },
   {
@@ -231,7 +483,7 @@
       "customers": 1,
       "off_": 1797411660000,
       "etr": 1797434100000,
-      "ticket": "16092242",
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -253,69 +505,13 @@
   },
   {
     "attributes": {
-      "objectid": 314916,
-      "boundary": null,
-      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
-      "customers": 17,
-      "off_": 1797411060000,
-      "etr": 1797426000000,
-      "ticket": "16092242",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4814774.269699998,-11687048.6182",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{4FCB9457-8C6B-4257-A729-ECEB6DF6B6F7}",
-      "county": "ARAPAHOE",
-      "cause": "Planned",
-      "city": "Englewood",
-      "xcelarea": "Englewood"
-    },
-    "geometry": {
-      "x": -11687048.6182,
-      "y": 4814774.2696999982
-    }
-  },
-  {
-    "attributes": {
-      "objectid": 314938,
-      "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 4,
-      "off_": 1797412320000,
-      "etr": null,
-      "ticket": "16092242",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4965608.131700002,-11685117.9575",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{72F88F47-EBA7-47DA-9558-0F290F1133AF}",
-      "county": "LARIMER",
-      "cause": "Unplanned",
-      "city": "Wellington,  Fort Collins",
-      "xcelarea": "Wellington,  Fort Collins"
-    },
-    "geometry": {
-      "x": -11685117.9575,
-      "y": 4965608.1317000017
-    }
-  },
-  {
-    "attributes": {
       "objectid": 314850,
       "boundary": null,
       "comments": "We are performing work in your area to maintain safe and reliable power to you.",
       "customers": 4,
       "off_": 1797408420000,
       "etr": 1797423300000,
-      "ticket": "16092242",
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -337,114 +533,30 @@
   },
   {
     "attributes": {
-      "objectid": 314829,
+      "objectid": 314916,
       "boundary": null,
       "comments": "We are performing work in your area to maintain safe and reliable power to you.",
-      "customers": 5,
-      "off_": 1797407760000,
-      "etr": 1797435000000,
-      "ticket": "16092242",
+      "customers": 17,
+      "off_": 1797411060000,
+      "etr": 1797426000000,
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
       "outagestatus": 0,
       "datastatus": null,
-      "latlong": "4798758.659199998,-11997912.1546",
+      "latlong": "4814774.269699998,-11687048.6182",
       "states": "CO",
       "crewstatus": null,
-      "globalid": "{687BF11F-662D-4E48-9DB8-0469C5C41EC0}",
-      "county": "GARFIELD",
+      "globalid": "{4FCB9457-8C6B-4257-A729-ECEB6DF6B6F7}",
+      "county": "ARAPAHOE",
       "cause": "Planned",
-      "city": "Rifle",
-      "xcelarea": "Rifle"
+      "city": "Englewood",
+      "xcelarea": "Englewood"
     },
     "geometry": {
-      "x": -11997912.1546,
-      "y": 4798758.6591999978
-    }
-  },
-  {
-    "attributes": {
-      "objectid": 314923,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1797411360000,
-      "etr": 1797426000000,
-      "ticket": "16092242",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4821507.387500003,-11672149.5731",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{AB0FF221-492F-4718-9581-6A9668AF3758}",
-      "county": "ARAPAHOE",
-      "cause": "Unplanned",
-      "city": "Aurora",
-      "xcelarea": "Aurora"
-    },
-    "geometry": {
-      "x": -11672149.573100001,
-      "y": 4821507.387500003
-    }
-  },
-  {
-    "attributes": {
-      "objectid": 314924,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1797411420000,
-      "etr": 1797426000000,
-      "ticket": "16092242",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4829099.267700002,-11652738.1177",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{50AB70E8-3279-401E-96C7-FE8F01A8CC01}",
-      "county": "ADAMS",
-      "cause": "Unplanned",
-      "city": "Aurora",
-      "xcelarea": "Aurora"
-    },
-    "geometry": {
-      "x": -11652738.117699999,
-      "y": 4829099.2677000016
-    }
-  },
-  {
-    "attributes": {
-      "objectid": 314925,
-      "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 1,
-      "off_": 1797411480000,
-      "etr": 1797426000000,
-      "ticket": "16092242",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4806848.2689,-11682707.903900001",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{DA9AB52B-B006-4438-BC21-FFB283AB20E3}",
-      "county": "ARAPAHOE",
-      "cause": "Unplanned",
-      "city": "Centennial",
-      "xcelarea": "Centennial"
-    },
-    "geometry": {
-      "x": -11682707.903900001,
-      "y": 4806848.2688999996
+      "x": -11687048.6182,
+      "y": 4814774.2696999982
     }
   },
   {
@@ -455,7 +567,7 @@
       "customers": 1,
       "off_": 1797412560000,
       "etr": 1797427800000,
-      "ticket": "16092242",
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -477,125 +589,13 @@
   },
   {
     "attributes": {
-      "objectid": 314940,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 7,
-      "off_": 1797412380000,
-      "etr": 1797426900000,
-      "ticket": "16092242",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4838463.9657000005,-11663151.341400001",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{BDF1A5B2-33FB-4363-9E42-C35F11105431}",
-      "county": "DENVER",
-      "cause": "Unplanned",
-      "city": "Denver",
-      "xcelarea": "Denver"
-    },
-    "geometry": {
-      "x": -11663151.341400001,
-      "y": 4838463.9657000005
-    }
-  },
-  {
-    "attributes": {
-      "objectid": 314945,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1797412680000,
-      "etr": 1797427800000,
-      "ticket": "16092242",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4819999.858499996,-11679310.9696",
-      "states": "CO",
-      "crewstatus": "",
-      "globalid": "{25A17C56-9C27-4294-B545-73D55DF5191C}",
-      "county": "DENVER",
-      "cause": "Unplanned",
-      "city": "Denver",
-      "xcelarea": "Denver"
-    },
-    "geometry": {
-      "x": -11679310.969599999,
-      "y": 4819999.8584999964
-    }
-  },
-  {
-    "attributes": {
-      "objectid": 314946,
-      "boundary": null,
-      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
-      "customers": 99,
-      "off_": 1797412800000,
-      "etr": 1797427800000,
-      "ticket": "16092242",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4862893.737099998,-11716052.4384",
-      "states": "CO",
-      "crewstatus": "",
-      "globalid": "{42BA2BF5-5476-473A-8D5F-C622168A5F6E}",
-      "county": "BOULDER",
-      "cause": "Planned",
-      "city": "Boulder",
-      "xcelarea": "Boulder"
-    },
-    "geometry": {
-      "x": -11716052.4384,
-      "y": 4862893.7370999977
-    }
-  },
-  {
-    "attributes": {
-      "objectid": 314930,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1797411420000,
-      "etr": 1797426000000,
-      "ticket": "16092242",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4822911.448200002,-11669062.8016",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{AA8ED064-FB97-4AC7-BE11-AAEDAFB446C4}",
-      "county": "ARAPAHOE",
-      "cause": "Unplanned",
-      "city": "Aurora",
-      "xcelarea": "Aurora"
-    },
-    "geometry": {
-      "x": -11669062.8016,
-      "y": 4822911.4482000023
-    }
-  },
-  {
-    "attributes": {
       "objectid": 314901,
       "boundary": null,
       "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 1,
       "off_": 1797410580000,
       "etr": 1797425100000,
-      "ticket": "16092242",
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -617,41 +617,13 @@
   },
   {
     "attributes": {
-      "objectid": 314909,
-      "boundary": null,
-      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
-      "customers": 5,
-      "off_": 1797410940000,
-      "etr": 1797426000000,
-      "ticket": "16092242",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4830676.1696000025,-11706164.1184",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{FFCAA388-EC1B-4291-A589-EE9584DD16E1}",
-      "county": "JEFFERSON",
-      "cause": "Planned",
-      "city": "Golden",
-      "xcelarea": "Golden"
-    },
-    "geometry": {
-      "x": -11706164.1184,
-      "y": 4830676.1696000025
-    }
-  },
-  {
-    "attributes": {
       "objectid": 314910,
       "boundary": null,
       "comments": "We are performing work in your area to maintain safe and reliable power to you.",
       "customers": 6,
       "off_": 1797411000000,
       "etr": 1797436800000,
-      "ticket": "16092242",
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -679,7 +651,7 @@
       "customers": 15,
       "off_": 1797368100000,
       "etr": 1797422400000,
-      "ticket": "16092242",
+      "ticket": "16094242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -697,6 +669,34 @@
     "geometry": {
       "x": -11669459.175799999,
       "y": 4807292.5768999979
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 314909,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 5,
+      "off_": 1797410940000,
+      "etr": 1797426000000,
+      "ticket": "16094242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4830676.1696000025,-11706164.1184",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{FFCAA388-EC1B-4291-A589-EE9584DD16E1}",
+      "county": "JEFFERSON",
+      "cause": "Planned",
+      "city": "Golden",
+      "xcelarea": "Golden"
+    },
+    "geometry": {
+      "x": -11706164.1184,
+      "y": 4830676.1696000025
     }
   }
 ]
