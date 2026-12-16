@@ -7,7 +7,7 @@
       "customers": 6,
       "off_": 1797406740000,
       "etr": 1797421500000,
-      "ticket": "16082242",
+      "ticket": "16084242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -35,7 +35,7 @@
       "customers": 1,
       "off_": 1797399120000,
       "etr": 1797414300000,
-      "ticket": "16082242",
+      "ticket": "16084242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -59,11 +59,11 @@
     "attributes": {
       "objectid": 314865,
       "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
       "customers": 1,
       "off_": 1797409320000,
       "etr": null,
-      "ticket": "16082242",
+      "ticket": "16084242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -71,10 +71,10 @@
       "datastatus": null,
       "latlong": "4930179.5568,-11668039.6252",
       "states": "CO",
-      "crewstatus": "",
+      "crewstatus": null,
       "globalid": "{C69E1DC7-0F39-4E04-A918-4E941A1A060B}",
       "county": "WELD",
-      "cause": "Unplanned",
+      "cause": "Planned",
       "city": "Greeley",
       "xcelarea": "Greeley"
     },
@@ -91,7 +91,7 @@
       "customers": 5,
       "off_": 1797407760000,
       "etr": 1797435000000,
-      "ticket": "16082242",
+      "ticket": "16084242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -113,13 +113,41 @@
   },
   {
     "attributes": {
+      "objectid": 314896,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 2,
+      "off_": 1797410460000,
+      "etr": 1797425100000,
+      "ticket": "16084242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4953118.996799998,-11703361.035799999",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{3293D1C2-7EDC-4C2A-9D6C-49E7DB4D5F0D}",
+      "county": "LARIMER",
+      "cause": "Unplanned",
+      "city": "Fort Collins",
+      "xcelarea": "Fort Collins"
+    },
+    "geometry": {
+      "x": -11703361.035799999,
+      "y": 4953118.996799998
+    }
+  },
+  {
+    "attributes": {
       "objectid": 314815,
       "boundary": null,
       "comments": "We are performing work in your area to maintain safe and reliable power to you.",
       "customers": 10,
       "off_": 1797406440000,
       "etr": 1797421500000,
-      "ticket": "16082242",
+      "ticket": "16084242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -147,7 +175,7 @@
       "customers": 9,
       "off_": 1797408540000,
       "etr": 1797423300000,
-      "ticket": "16082242",
+      "ticket": "16084242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -175,7 +203,7 @@
       "customers": 4,
       "off_": 1797408420000,
       "etr": 1797423300000,
-      "ticket": "16082242",
+      "ticket": "16084242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -197,30 +225,30 @@
   },
   {
     "attributes": {
-      "objectid": 314853,
+      "objectid": 314884,
       "boundary": null,
       "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
       "customers": 1,
-      "off_": 1797408480000,
-      "etr": 1797423300000,
-      "ticket": "16082242",
+      "off_": 1797409800000,
+      "etr": 1797424200000,
+      "ticket": "16084242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
       "outagestatus": 0,
       "datastatus": null,
-      "latlong": "4810313.795299999,-11687458.9296",
+      "latlong": "4828342.0195999965,-11672311.77",
       "states": "CO",
       "crewstatus": null,
-      "globalid": "{E0B47240-9E2C-430D-9474-8478C8337639}",
-      "county": "ARAPAHOE",
+      "globalid": "{3DE5186B-E72E-4290-A9B1-9AB235C594D0}",
+      "county": "ADAMS",
       "cause": "Unplanned",
-      "city": "Littleton",
-      "xcelarea": "Littleton"
+      "city": "Aurora",
+      "xcelarea": "Aurora"
     },
     "geometry": {
-      "x": -11687458.9296,
-      "y": 4810313.7952999994
+      "x": -11672311.77,
+      "y": 4828342.0195999965
     }
   },
   {
@@ -231,7 +259,7 @@
       "customers": 4,
       "off_": 1797408960000,
       "etr": 1797435000000,
-      "ticket": "16082242",
+      "ticket": "16084242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -253,13 +281,125 @@
   },
   {
     "attributes": {
+      "objectid": 314890,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797409980000,
+      "etr": 1797425100000,
+      "ticket": "16084242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4841077.237400003,-11696394.927000001",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{16668F70-5933-4DC7-BA8B-24465F8D0F7F}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Westminster",
+      "xcelarea": "Westminster"
+    },
+    "geometry": {
+      "x": -11696394.927000001,
+      "y": 4841077.2374000028
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 314894,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797410040000,
+      "etr": 1797425100000,
+      "ticket": "16084242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4845371.160999998,-11681988.499499999",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{8C7E3D62-B462-4928-9377-41696E4299FD}",
+      "county": "ADAMS",
+      "cause": "Unplanned",
+      "city": "Thornton",
+      "xcelarea": "Thornton"
+    },
+    "geometry": {
+      "x": -11681988.499499999,
+      "y": 4845371.1609999985
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 314895,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797410100000,
+      "etr": 1797425100000,
+      "ticket": "16084242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4849889.055600002,-11702619.3585",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{6ADDBBD6-0A4B-4069-85DA-2F478E8AE902}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Westminster",
+      "xcelarea": "Westminster"
+    },
+    "geometry": {
+      "x": -11702619.3585,
+      "y": 4849889.0556000024
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 314897,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797410280000,
+      "etr": 1797425100000,
+      "ticket": "16084242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4801832.387400001,-11686461.3779",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{8843D1AE-4B1A-47BD-9339-A7A25BD8F385}",
+      "county": "DOUGLAS",
+      "cause": "Unplanned",
+      "city": "Highlands Ranch",
+      "xcelarea": "Highlands Ranch"
+    },
+    "geometry": {
+      "x": -11686461.377900001,
+      "y": 4801832.3874000013
+    }
+  },
+  {
+    "attributes": {
       "objectid": 314736,
       "boundary": null,
       "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 15,
       "off_": 1797368100000,
       "etr": 1797422400000,
-      "ticket": "16082242",
+      "ticket": "16084242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -281,30 +421,30 @@
   },
   {
     "attributes": {
-      "objectid": 314866,
+      "objectid": 314885,
       "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1797409020000,
-      "etr": 1797424200000,
-      "ticket": "16082242",
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 18,
+      "off_": 1797409980000,
+      "etr": 1797425100000,
+      "ticket": "16084242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
       "outagestatus": 0,
       "datastatus": null,
-      "latlong": "4932713.636299998,-11695735.3434",
+      "latlong": "4862454.915899999,-11716889.622200001",
       "states": "CO",
-      "crewstatus": "",
-      "globalid": "{60AC2744-E2EE-4D55-A000-71C6C0568BD6}",
-      "county": "LARIMER",
-      "cause": "Unplanned",
-      "city": "Loveland",
-      "xcelarea": "Loveland"
+      "crewstatus": null,
+      "globalid": "{CC52E490-EC15-46E9-AA37-67B844E15069}",
+      "county": "BOULDER",
+      "cause": "Planned",
+      "city": "Boulder",
+      "xcelarea": "Boulder"
     },
     "geometry": {
-      "x": -11695735.3434,
-      "y": 4932713.6362999976
+      "x": -11716889.622200001,
+      "y": 4862454.9158999994
     }
   }
 ]
