@@ -7,7 +7,7 @@
       "customers": 5,
       "off_": 1797439020000,
       "etr": 1797483600000,
-      "ticket": "16234242",
+      "ticket": "17000642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -35,7 +35,7 @@
       "customers": 5,
       "off_": 1797456060000,
       "etr": null,
-      "ticket": "16234242",
+      "ticket": "17000642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -63,7 +63,7 @@
       "customers": 6,
       "off_": 1797436440000,
       "etr": 1797473700000,
-      "ticket": "16234242",
+      "ticket": "17000642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -91,7 +91,7 @@
       "customers": 2,
       "off_": 1797446880000,
       "etr": 1797462000000,
-      "ticket": "16234242",
+      "ticket": "17000642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -113,13 +113,41 @@
   },
   {
     "attributes": {
+      "objectid": 315382,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 21,
+      "off_": 1797461880000,
+      "etr": 1797476400000,
+      "ticket": "17000642",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4866445.7919000015,-11699976.1051",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{38174D9F-0C48-45E9-894F-FF5E8463F353}",
+      "county": "BOULDER",
+      "cause": "Unplanned",
+      "city": "Lafayette",
+      "xcelarea": "Lafayette"
+    },
+    "geometry": {
+      "x": -11699976.1051,
+      "y": 4866445.7919000015
+    }
+  },
+  {
+    "attributes": {
       "objectid": 315369,
       "boundary": null,
       "comments": "We are performing work in your area to maintain safe and reliable power to you.",
       "customers": 2,
       "off_": 1797456180000,
       "etr": null,
-      "ticket": "16234242",
+      "ticket": "17000642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -147,7 +175,7 @@
       "customers": 1,
       "off_": 1797455640000,
       "etr": null,
-      "ticket": "16234242",
+      "ticket": "17000642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -165,34 +193,6 @@
     "geometry": {
       "x": -11717518.3759,
       "y": 4867852.4641999975
-    }
-  },
-  {
-    "attributes": {
-      "objectid": 315382,
-      "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 21,
-      "off_": 1797461880000,
-      "etr": 1797476400000,
-      "ticket": "16234242",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4866445.7919000015,-11699976.1051",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{38174D9F-0C48-45E9-894F-FF5E8463F353}",
-      "county": "BOULDER",
-      "cause": "Unplanned",
-      "city": "Lafayette",
-      "xcelarea": "Lafayette"
-    },
-    "geometry": {
-      "x": -11699976.1051,
-      "y": 4866445.7919000015
     }
   }
 ]
