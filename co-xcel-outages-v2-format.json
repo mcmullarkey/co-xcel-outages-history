@@ -7,7 +7,7 @@
       "customers": 2,
       "off_": 1797446880000,
       "etr": 1797499800000,
-      "ticket": "17070642",
+      "ticket": "17072242",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -29,13 +29,41 @@
   },
   {
     "attributes": {
-      "objectid": 315411,
+      "objectid": 315477,
       "boundary": null,
       "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797491640000,
+      "etr": 1797506100000,
+      "ticket": "17072242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4828716.886100002,-11671529.5346",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{CC738B23-9864-45BF-8102-55EC0CE0FCD5}",
+      "county": "ADAMS",
+      "cause": "Unplanned",
+      "city": "Aurora",
+      "xcelarea": "Aurora"
+    },
+    "geometry": {
+      "x": -11671529.534600001,
+      "y": 4828716.8861000016
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 315411,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 1666,
       "off_": 1797481380000,
       "etr": 1797496200000,
-      "ticket": "17070642",
+      "ticket": "17072242",
       "outageimpact": "Large",
       "outagetype": "Outage",
       "medialink": null,
@@ -53,6 +81,34 @@
     "geometry": {
       "x": -11671721.648699999,
       "y": 4796827.2757999972
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 315479,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797491880000,
+      "etr": 1797507000000,
+      "ticket": "17072242",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4840508.983800001,-11696561.7838",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{3BEEC82B-FA5B-4E0F-B036-2B6445BB08E8}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Arvada",
+      "xcelarea": "Arvada"
+    },
+    "geometry": {
+      "x": -11696561.7838,
+      "y": 4840508.9838000014
     }
   }
 ]
