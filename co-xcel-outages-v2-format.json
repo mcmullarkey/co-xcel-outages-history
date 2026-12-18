@@ -7,7 +7,7 @@
       "customers": 1,
       "off_": 1797579240000,
       "etr": 1797594300000,
-      "ticket": "18074242",
+      "ticket": "18080642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -35,7 +35,7 @@
       "customers": 1,
       "off_": 1797578400000,
       "etr": 1797593400000,
-      "ticket": "18074242",
+      "ticket": "18080642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -57,13 +57,97 @@
   },
   {
     "attributes": {
+      "objectid": 316044,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 2,
+      "off_": 1797580620000,
+      "etr": 1797595200000,
+      "ticket": "18080642",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4906033.478299998,-11664744.236499999",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{F66F7AB9-EBAB-4278-9598-193853C0DF03}",
+      "county": "WELD",
+      "cause": "Planned",
+      "city": "Gilcrest,  Platteville",
+      "xcelarea": "Gilcrest,  Platteville"
+    },
+    "geometry": {
+      "x": -11664744.236499999,
+      "y": 4906033.4782999977
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 316018,
+      "boundary": null,
+      "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 42,
+      "off_": 1797571200000,
+      "etr": 1797586200000,
+      "ticket": "18080642",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4734828.358800001,-12078367.3091",
+      "states": "CO",
+      "crewstatus": "Crew Onsite",
+      "globalid": "{AD0ED046-8136-4BDA-94BF-D38F3020C6CE}",
+      "county": "MESA",
+      "cause": "Unplanned",
+      "city": "Grand Junction",
+      "xcelarea": "Grand Junction"
+    },
+    "geometry": {
+      "x": -12078367.3091,
+      "y": 4734828.3588000014
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 316045,
+      "boundary": null,
+      "comments": "We are performing work in your area to maintain safe and reliable power to you.",
+      "customers": 4,
+      "off_": 1797580740000,
+      "etr": 1797595200000,
+      "ticket": "18080642",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4867747.436800003,-11727485.2151",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{6D58E1BC-5E1D-40C6-B924-CAC226DE0D1D}",
+      "county": "BOULDER",
+      "cause": "Planned",
+      "city": "Boulder",
+      "xcelarea": "Boulder"
+    },
+    "geometry": {
+      "x": -11727485.2151,
+      "y": 4867747.4368000031
+    }
+  },
+  {
+    "attributes": {
       "objectid": 316023,
       "boundary": null,
       "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
       "customers": 1,
       "off_": 1797575040000,
       "etr": 1797589800000,
-      "ticket": "18074242",
+      "ticket": "18080642",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -81,34 +165,6 @@
     "geometry": {
       "x": -12078443.9882,
       "y": 4734392.7396000028
-    }
-  },
-  {
-    "attributes": {
-      "objectid": 316018,
-      "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 42,
-      "off_": 1797571200000,
-      "etr": 1797586200000,
-      "ticket": "18074242",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4734828.358800001,-12078367.3091",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{AD0ED046-8136-4BDA-94BF-D38F3020C6CE}",
-      "county": "MESA",
-      "cause": "Unplanned",
-      "city": "Grand Junction",
-      "xcelarea": "Grand Junction"
-    },
-    "geometry": {
-      "x": -12078367.3091,
-      "y": 4734828.3588000014
     }
   }
 ]
