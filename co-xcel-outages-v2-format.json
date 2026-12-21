@@ -7,7 +7,7 @@
       "customers": 49,
       "off_": 1797844560000,
       "etr": 1797859800000,
-      "ticket": "21102207",
+      "ticket": "21104206",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -35,7 +35,7 @@
       "customers": 2,
       "off_": 1797773580000,
       "etr": 1797865200000,
-      "ticket": "21102207",
+      "ticket": "21104206",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -63,7 +63,7 @@
       "customers": 1,
       "off_": 1797837660000,
       "etr": 1797852600000,
-      "ticket": "21102207",
+      "ticket": "21104206",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -85,30 +85,30 @@
   },
   {
     "attributes": {
-      "objectid": 317270,
+      "objectid": 317385,
       "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 16,
-      "off_": 1797841020000,
-      "etr": 1797856200000,
-      "ticket": "21102207",
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797849480000,
+      "etr": 1797864300000,
+      "ticket": "21104206",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
       "outagestatus": 0,
       "datastatus": null,
-      "latlong": "4837447.963600002,-11685736.5767",
+      "latlong": "4812020.750799999,-11723246.881299999",
       "states": "CO",
-      "crewstatus": null,
-      "globalid": "{20035366-350C-44B7-866A-497A39C0165F}",
-      "county": "ADAMS",
+      "crewstatus": "",
+      "globalid": "{26B19E24-D9D8-4490-A26A-7DC023EA0CFA}",
+      "county": "JEFFERSON",
       "cause": "Unplanned",
-      "city": "Denver",
-      "xcelarea": "Denver"
+      "city": "Evergreen",
+      "xcelarea": "Evergreen"
     },
     "geometry": {
-      "x": -11685736.5767,
-      "y": 4837447.9636000022
+      "x": -11723246.881299999,
+      "y": 4812020.7507999986
     }
   },
   {
@@ -119,7 +119,7 @@
       "customers": 1,
       "off_": 1797847320000,
       "etr": null,
-      "ticket": "21102207",
+      "ticket": "21104206",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -141,13 +141,41 @@
   },
   {
     "attributes": {
+      "objectid": 317347,
+      "boundary": null,
+      "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 2,
+      "off_": 1797847200000,
+      "etr": 1797861600000,
+      "ticket": "21104206",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4777284.808300003,-11804931.2379",
+      "states": "CO",
+      "crewstatus": "Crew Onsite",
+      "globalid": "{8FBC9A5D-2561-48B7-A0CA-68FD57FE1877}",
+      "county": "SUMMIT",
+      "cause": "Unplanned",
+      "city": "Breckenridge",
+      "xcelarea": "Breckenridge"
+    },
+    "geometry": {
+      "x": -11804931.2379,
+      "y": 4777284.8083000034
+    }
+  },
+  {
+    "attributes": {
       "objectid": 317269,
       "boundary": null,
       "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 2556,
       "off_": 1797841020000,
       "etr": null,
-      "ticket": "21102207",
+      "ticket": "21104206",
       "outageimpact": "Large",
       "outagetype": "Outage",
       "medialink": null,
@@ -169,41 +197,13 @@
   },
   {
     "attributes": {
-      "objectid": 317347,
-      "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 2,
-      "off_": 1797847200000,
-      "etr": 1797861600000,
-      "ticket": "21102207",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4777284.808300003,-11804931.2379",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{8FBC9A5D-2561-48B7-A0CA-68FD57FE1877}",
-      "county": "SUMMIT",
-      "cause": "Unplanned",
-      "city": "Breckenridge",
-      "xcelarea": "Breckenridge"
-    },
-    "geometry": {
-      "x": -11804931.2379,
-      "y": 4777284.8083000034
-    }
-  },
-  {
-    "attributes": {
       "objectid": 317350,
       "boundary": null,
       "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 2,
       "off_": 1797839880000,
       "etr": 1797854400000,
-      "ticket": "21102207",
+      "ticket": "21104206",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -225,30 +225,86 @@
   },
   {
     "attributes": {
-      "objectid": 317339,
+      "objectid": 317387,
       "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 1,
-      "off_": 1797846600000,
-      "etr": 1797861600000,
-      "ticket": "21102207",
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1645,
+      "off_": 1797849540000,
+      "etr": 1797864300000,
+      "ticket": "21104206",
+      "outageimpact": "Large",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4806717.003600001,-11727005.0195",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{CAA94122-68F8-437D-A84B-76436DDBC5AE}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Evergreen",
+      "xcelarea": "Evergreen"
+    },
+    "geometry": {
+      "x": -11727005.0195,
+      "y": 4806717.0036000013
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 317390,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 2,
+      "off_": 1797849660000,
+      "etr": 1797864300000,
+      "ticket": "21104206",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
       "outagestatus": 0,
       "datastatus": null,
-      "latlong": "4731121.491400003,-12085299.914099999",
+      "latlong": "4813062.056699999,-11731136.554499999",
       "states": "CO",
-      "crewstatus": null,
-      "globalid": "{78C8FD45-C76A-4B10-AD48-81CDC9E0365D}",
-      "county": "MESA",
+      "crewstatus": "",
+      "globalid": "{B9FE57D2-CDE8-49DB-A6C4-1EF98FB3BE56}",
+      "county": "JEFFERSON",
       "cause": "Unplanned",
-      "city": "Grand Junction",
-      "xcelarea": "Grand Junction"
+      "city": "Evergreen",
+      "xcelarea": "Evergreen"
     },
     "geometry": {
-      "x": -12085299.914099999,
-      "y": 4731121.4914000034
+      "x": -11731136.554499999,
+      "y": 4813062.0566999987
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 317391,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797849600000,
+      "etr": 1797864300000,
+      "ticket": "21104206",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4813414.392499998,-11724343.1356",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{8549C6EF-6A32-4A97-9247-FBD6D0BF8BDA}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Evergreen",
+      "xcelarea": "Evergreen"
+    },
+    "geometry": {
+      "x": -11724343.135600001,
+      "y": 4813414.3924999982
     }
   },
   {
@@ -259,7 +315,7 @@
       "customers": 1,
       "off_": 1797839880000,
       "etr": 1797854400000,
-      "ticket": "21102207",
+      "ticket": "21104206",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -281,58 +337,310 @@
   },
   {
     "attributes": {
-      "objectid": 317364,
+      "objectid": 317392,
       "boundary": null,
       "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1797848220000,
-      "etr": null,
-      "ticket": "21102207",
+      "customers": 2,
+      "off_": 1797849660000,
+      "etr": 1797864300000,
+      "ticket": "21104206",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
       "outagestatus": 0,
       "datastatus": null,
-      "latlong": "4860332.428400002,-11699049.2835",
+      "latlong": "4813844.1127,-11733495.1306",
       "states": "CO",
       "crewstatus": "",
-      "globalid": "{2E07830F-4E6F-4481-A5DE-D491645066E0}",
-      "county": "BOULDER",
+      "globalid": "{41453087-7247-4D09-AEBD-832B298B2BDE}",
+      "county": "CLEAR CREEK",
       "cause": "Unplanned",
-      "city": "Lafayette",
-      "xcelarea": "Lafayette"
+      "city": "Evergreen",
+      "xcelarea": "Evergreen"
     },
     "geometry": {
-      "x": -11699049.283500001,
-      "y": 4860332.4284000024
+      "x": -11733495.1306,
+      "y": 4813844.1127000004
     }
   },
   {
     "attributes": {
-      "objectid": 317365,
+      "objectid": 317339,
       "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 1,
-      "off_": 1797848280000,
-      "etr": 1797863400000,
-      "ticket": "21102207",
+      "off_": 1797846600000,
+      "etr": 1797861600000,
+      "ticket": "21104206",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
       "outagestatus": 0,
       "datastatus": null,
-      "latlong": "4799706.654700004,-11686761.0243",
+      "latlong": "4731121.491400003,-12085299.914099999",
       "states": "CO",
-      "crewstatus": "",
-      "globalid": "{FA4749F0-391A-4491-AAC7-349BF1F3A5FA}",
-      "county": "DOUGLAS",
+      "crewstatus": null,
+      "globalid": "{78C8FD45-C76A-4B10-AD48-81CDC9E0365D}",
+      "county": "MESA",
       "cause": "Unplanned",
-      "city": "Littleton",
-      "xcelarea": "Littleton"
+      "city": "Grand Junction",
+      "xcelarea": "Grand Junction"
     },
     "geometry": {
-      "x": -11686761.0243,
-      "y": 4799706.6547000036
+      "x": -12085299.914099999,
+      "y": 4731121.4914000034
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 317384,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 197,
+      "off_": 1797849240000,
+      "etr": 1797864300000,
+      "ticket": "21104206",
+      "outageimpact": "Medium",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4813168.590499997,-11723298.1195",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{14753E4B-C7AD-42D0-99A7-1255FE69048E}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Kittredge,  Evergreen",
+      "xcelarea": "Kittredge,  Evergreen"
+    },
+    "geometry": {
+      "x": -11723298.1195,
+      "y": 4813168.5904999971
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 317394,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797849600000,
+      "etr": 1797864300000,
+      "ticket": "21104206",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4813323.077399999,-11733732.6686",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{52BFC5FA-2ADA-40FB-B0C7-7B91F233BCC0}",
+      "county": "CLEAR CREEK",
+      "cause": "Unplanned",
+      "city": "Evergreen",
+      "xcelarea": "Evergreen"
+    },
+    "geometry": {
+      "x": -11733732.6686,
+      "y": 4813323.0773999989
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 317380,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797849180000,
+      "etr": 1797864300000,
+      "ticket": "21104206",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4840089.169699997,-11692312.4038",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{50F9589A-F47B-4400-99F7-90C57CB9BEF3}",
+      "county": "ADAMS",
+      "cause": "Unplanned",
+      "city": "Denver",
+      "xcelarea": "Denver"
+    },
+    "geometry": {
+      "x": -11692312.4038,
+      "y": 4840089.1696999967
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 317382,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 5,
+      "off_": 1797849300000,
+      "etr": 1797864300000,
+      "ticket": "21104206",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4811771.7195999995,-11723099.2027",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{A7613BD0-C72C-42A5-9EC8-0B42A3B8A9A3}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Evergreen",
+      "xcelarea": "Evergreen"
+    },
+    "geometry": {
+      "x": -11723099.2027,
+      "y": 4811771.7195999995
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 317383,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797849360000,
+      "etr": 1797864300000,
+      "ticket": "21104206",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4811744.251900002,-11723300.211199999",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{44CE1466-BD00-4F68-87C3-205EEE9D0EEE}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Evergreen",
+      "xcelarea": "Evergreen"
+    },
+    "geometry": {
+      "x": -11723300.211199999,
+      "y": 4811744.2519000024
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 317386,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 4,
+      "off_": 1797849540000,
+      "etr": 1797864300000,
+      "ticket": "21104206",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4813435.802199997,-11724484.6928",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{5BC925FF-815E-4C36-B31A-FF51EFC16EB3}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Evergreen",
+      "xcelarea": "Evergreen"
+    },
+    "geometry": {
+      "x": -11724484.6928,
+      "y": 4813435.802199997
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 317388,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797849600000,
+      "etr": 1797864300000,
+      "ticket": "21104206",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4826212.048699997,-11703575.0141",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{41A53514-1161-4DCC-A050-93029A297484}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Lakewood",
+      "xcelarea": "Lakewood"
+    },
+    "geometry": {
+      "x": -11703575.0141,
+      "y": 4826212.0486999974
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 317389,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797849660000,
+      "etr": 1797864300000,
+      "ticket": "21104206",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4813394.512100004,-11724951.6981",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{3046A470-8E39-415F-9276-D5F331260644}",
+      "county": "JEFFERSON",
+      "cause": "Unplanned",
+      "city": "Evergreen",
+      "xcelarea": "Evergreen"
+    },
+    "geometry": {
+      "x": -11724951.698100001,
+      "y": 4813394.5121000037
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 317393,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 734,
+      "off_": 1797849540000,
+      "etr": 1797864300000,
+      "ticket": "21104206",
+      "outageimpact": "Medium",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4813627.974600002,-11725326.6166",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{E85BA192-511A-4095-86E9-ABB260A2EF0E}",
+      "county": "JEFFERSON, CLEAR CREEK",
+      "cause": "Unplanned",
+      "city": "Evergreen",
+      "xcelarea": "Evergreen"
+    },
+    "geometry": {
+      "x": -11725326.616599999,
+      "y": 4813627.9746000022
     }
   }
 ]
