@@ -7,7 +7,7 @@
       "customers": 1,
       "off_": 1797837660000,
       "etr": 1797852600000,
-      "ticket": "21084207",
+      "ticket": "21090606",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -35,7 +35,7 @@
       "customers": 2,
       "off_": 1797773580000,
       "etr": 1797865200000,
-      "ticket": "21084207",
+      "ticket": "21090606",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -63,7 +63,7 @@
       "customers": 2556,
       "off_": 1797841020000,
       "etr": null,
-      "ticket": "21084207",
+      "ticket": "21090606",
       "outageimpact": "Large",
       "outagetype": "Outage",
       "medialink": null,
@@ -73,7 +73,7 @@
       "states": "CO",
       "crewstatus": null,
       "globalid": "{DC658EE5-9840-4034-BA3E-706D1F0AED80}",
-      "county": "BOULDER, LARIMER",
+      "county": "LARIMER, BOULDER",
       "cause": "PSPS",
       "city": "Ward,  Raymond,  Lyons,  Boulder,  Nederland,  Riverside,  Jamestown",
       "xcelarea": "Ward,  Raymond,  Lyons,  Boulder,  Nederland,  Riverside,  Jamestown"
@@ -91,7 +91,7 @@
       "customers": 1,
       "off_": 1797841020000,
       "etr": 1797856200000,
-      "ticket": "21084207",
+      "ticket": "21090606",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -119,7 +119,7 @@
       "customers": 2,
       "off_": 1797839880000,
       "etr": 1797854400000,
-      "ticket": "21084207",
+      "ticket": "21090606",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -143,11 +143,11 @@
     "attributes": {
       "objectid": 317279,
       "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 2,
       "off_": 1797841980000,
       "etr": 1797857100000,
-      "ticket": "21084207",
+      "ticket": "21090606",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -169,30 +169,58 @@
   },
   {
     "attributes": {
-      "objectid": 317282,
+      "objectid": 317295,
       "boundary": null,
       "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
       "customers": 1,
-      "off_": 1797842160000,
-      "etr": null,
-      "ticket": "21084207",
+      "off_": 1797843060000,
+      "etr": 1797858000000,
+      "ticket": "21090606",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
       "outagestatus": 0,
       "datastatus": null,
-      "latlong": "4869016.7073,-11698341.0744",
+      "latlong": "4825474.612999998,-11696981.4638",
       "states": "CO",
       "crewstatus": null,
-      "globalid": "{7F3E252A-3CB2-469D-8301-6D504B2D2327}",
-      "county": "BOULDER",
+      "globalid": "{6A0CDA65-4106-4C42-B268-F84B9E9C074A}",
+      "county": "JEFFERSON",
       "cause": "Unplanned",
-      "city": "Erie",
-      "xcelarea": "Erie"
+      "city": "Lakewood",
+      "xcelarea": "Lakewood"
     },
     "geometry": {
-      "x": -11698341.0744,
-      "y": 4869016.7072999999
+      "x": -11696981.4638,
+      "y": 4825474.612999998
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 317293,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 7,
+      "off_": 1797842880000,
+      "etr": 1797858000000,
+      "ticket": "21090606",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4653533.592100002,-11797956.9716",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{A96D4BDD-C2FD-4A51-B79A-F8323E8F30B4}",
+      "county": "CHAFFEE",
+      "cause": "Unplanned",
+      "city": "Salida",
+      "xcelarea": "Salida"
+    },
+    "geometry": {
+      "x": -11797956.9716,
+      "y": 4653533.5921000019
     }
   },
   {
@@ -203,7 +231,7 @@
       "customers": 1,
       "off_": 1797840240000,
       "etr": null,
-      "ticket": "21084207",
+      "ticket": "21090606",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -221,6 +249,34 @@
     "geometry": {
       "x": -11717740.489399999,
       "y": 4871086.9976999983
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 317300,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1797843420000,
+      "etr": 1797858000000,
+      "ticket": "21090606",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4807887.896600001,-11673253.1633",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{0E16C213-2C51-4AF5-B57F-06315A71107E}",
+      "county": "ARAPAHOE",
+      "cause": "Unplanned",
+      "city": "Englewood",
+      "xcelarea": "Englewood"
+    },
+    "geometry": {
+      "x": -11673253.1633,
+      "y": 4807887.8966000006
     }
   }
 ]
