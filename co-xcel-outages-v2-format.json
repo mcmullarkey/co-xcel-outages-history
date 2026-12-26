@@ -7,7 +7,7 @@
       "customers": 85,
       "off_": 1798217940000,
       "etr": 1798232400000,
-      "ticket": "25192607",
+      "ticket": "25194607",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -31,11 +31,11 @@
     "attributes": {
       "objectid": 319210,
       "boundary": null,
-      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 8,
       "off_": 1798220700000,
       "etr": 1798235100000,
-      "ticket": "25192607",
+      "ticket": "25194607",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -43,7 +43,7 @@
       "datastatus": null,
       "latlong": "4810320.759199999,-11683977.2144",
       "states": "CO",
-      "crewstatus": null,
+      "crewstatus": "Crew Onsite",
       "globalid": "{9404F8AC-FE0C-4D08-AC55-E59C1A35D936}",
       "county": "ARAPAHOE",
       "cause": "Unplanned",
@@ -57,41 +57,13 @@
   },
   {
     "attributes": {
-      "objectid": 319207,
-      "boundary": null,
-      "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
-      "customers": 1,
-      "off_": 1798218600000,
-      "etr": 1798233300000,
-      "ticket": "25192607",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4828393.066799998,-11744233.4217",
-      "states": "CO",
-      "crewstatus": "Crew Onsite",
-      "globalid": "{E51DD5B0-33BB-41E3-BE6C-5A4B9A9C1C70}",
-      "county": "CLEAR CREEK",
-      "cause": "Unplanned",
-      "city": "Idaho Springs",
-      "xcelarea": "Idaho Springs"
-    },
-    "geometry": {
-      "x": -11744233.421700001,
-      "y": 4828393.0667999983
-    }
-  },
-  {
-    "attributes": {
       "objectid": 318930,
       "boundary": null,
       "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 1,
       "off_": 1798130520000,
       "etr": 1798165800000,
-      "ticket": "25192607",
+      "ticket": "25194607",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -109,6 +81,34 @@
     "geometry": {
       "x": -11655154.782600001,
       "y": 4918614.1636999995
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 319217,
+      "boundary": null,
+      "comments": "Crews are in the area working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 1,
+      "off_": 1798218600000,
+      "etr": 1798233300000,
+      "ticket": "25194607",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4828331.228500001,-11744163.768",
+      "states": "CO",
+      "crewstatus": "Crew Onsite",
+      "globalid": "{BCD30642-091A-45C6-B94A-9356435FBE40}",
+      "county": "CLEAR CREEK",
+      "cause": "Unplanned",
+      "city": "Idaho Springs",
+      "xcelarea": "Idaho Springs"
+    },
+    "geometry": {
+      "x": -11744163.767999999,
+      "y": 4828331.2285000011
     }
   }
 ]
