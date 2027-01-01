@@ -7,7 +7,7 @@
       "customers": 8,
       "off_": 1798792440000,
       "etr": 1798807500000,
-      "ticket": "1104607",
+      "ticket": "1111007",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -29,13 +29,69 @@
   },
   {
     "attributes": {
+      "objectid": 321347,
+      "boundary": null,
+      "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
+      "customers": 1,
+      "off_": 1798800300000,
+      "etr": 1798814700000,
+      "ticket": "1111007",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4500586.768600002,-11786741.1756",
+      "states": "CO",
+      "crewstatus": null,
+      "globalid": "{5842FD0A-564F-4CF8-AAD0-42043A4C978A}",
+      "county": "ALAMOSA",
+      "cause": "Unplanned",
+      "city": "Alamosa",
+      "xcelarea": "Alamosa"
+    },
+    "geometry": {
+      "x": -11786741.1756,
+      "y": 4500586.7686000019
+    }
+  },
+  {
+    "attributes": {
+      "objectid": 321353,
+      "boundary": null,
+      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
+      "customers": 1,
+      "off_": 1798801500000,
+      "etr": 1798816500000,
+      "ticket": "1111007",
+      "outageimpact": "Small",
+      "outagetype": "Outage",
+      "medialink": null,
+      "outagestatus": 0,
+      "datastatus": null,
+      "latlong": "4828097.081900001,-11677145.8857",
+      "states": "CO",
+      "crewstatus": "",
+      "globalid": "{A0BC7FE1-23BD-4852-9053-788614D7EF2A}",
+      "county": "DENVER",
+      "cause": "Unplanned",
+      "city": "Denver",
+      "xcelarea": "Denver"
+    },
+    "geometry": {
+      "x": -11677145.8857,
+      "y": 4828097.0819000006
+    }
+  },
+  {
+    "attributes": {
       "objectid": 321340,
       "boundary": null,
       "comments": "Crews are working to restore power as quickly and safely as possible. Please continue to check back for estimated restoration time updates. Thank you for your patience.",
       "customers": 1,
       "off_": 1798796580000,
       "etr": 1798811100000,
-      "ticket": "1104607",
+      "ticket": "1111007",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -63,7 +119,7 @@
       "customers": 1,
       "off_": 1798796400000,
       "etr": 1798811100000,
-      "ticket": "1104607",
+      "ticket": "1111007",
       "outageimpact": "Small",
       "outagetype": "Outage",
       "medialink": null,
@@ -81,34 +137,6 @@
     "geometry": {
       "x": -11703984.942600001,
       "y": 4805628.3169
-    }
-  },
-  {
-    "attributes": {
-      "objectid": 321345,
-      "boundary": null,
-      "comments": "The outage has been reported. Please continue to check back for additional updates regarding the restoration progress.",
-      "customers": 1,
-      "off_": 1798799760000,
-      "etr": 1798814700000,
-      "ticket": "1104607",
-      "outageimpact": "Small",
-      "outagetype": "Outage",
-      "medialink": null,
-      "outagestatus": 0,
-      "datastatus": null,
-      "latlong": "4822468.217799999,-11691198.242600001",
-      "states": "CO",
-      "crewstatus": null,
-      "globalid": "{471A1E8C-C5CF-4252-A234-73880FDA41A5}",
-      "county": "DENVER",
-      "cause": "Unplanned",
-      "city": "Denver",
-      "xcelarea": "Denver"
-    },
-    "geometry": {
-      "x": -11691198.242600001,
-      "y": 4822468.2177999988
     }
   }
 ]
